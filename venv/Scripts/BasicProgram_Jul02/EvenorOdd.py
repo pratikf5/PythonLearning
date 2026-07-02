@@ -5,3 +5,5 @@ if (22 % 2 == 0):
     print(f" {number} Number is : EVEN")
 else:
     print(f" {number} Number is ODD")
+
+    #made the changes
